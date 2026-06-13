@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        //4.html
+
+
+        // first question
+        // Write a program that checks if it’s raining or not and advises whether to take a raincoat.
+        
+
+        // var a=prompt("Enter the number and check the rain");
+        // if(a==true){
+        //     console.log("take a raincoat")
+        // }else {
+        //     console.log("not take a raincoat")
+        // }
+
+
+        
+        // second question
+        // Create a program that determines if a CIBIL score is excellent, good, average, or poor based on given ranges.
+        
+
+    //    var cibilscore=prompt("Enter the number and check your CIBIL score");
+        // if(cibilscore >=750 && cibilscore <=900) {
+        //     console.log ("Your CIBIL score is EXCELLENT.")
+        // }
+        // else if(cibilscore >=650 && cibilscore < 750) {
+        //     console.log ("Your CIBIL score is GOOD.")
+        // } else if(cibilscore >=550 && cibilscore < 650) {
+        //     console.log ("Your CIBIL score is AVERAGE.")
+        // } else if(cibilscore <=550 && cibilscore >= 0) {
+        //     console.log ("Your CIBIL score is POOR.")
+        // }else{
+        //     console.log("Invalid CIBIL score")
+        // }
+
+
+        // third question
+        // Validate a password based on its length and classify it as weak, or strong.
+
+        // var password=prompt("Enter the number and check your password is strong or weak");
+        // if(password.length>=8){
+        //     console.log("Password is strong")
+        // }else {
+        //     console.log("Password is weak")
+        // }
+
+
+        //  four question
+        // Calculate simple interest, and apply a discount for short-term loans (less than 1 year)
+
+
+        // var p=prompt("Enter the priciple amount");
+        // var r=prompt("Enter the rate amount");
+        // var t=prompt("Enter the time");
+        // var interest=p*r*t/100;
+        // console.log(interest, "It is interest amount")
+        // if(t<2){
+            // var discount=prompt("Enter the discount amount and check your final interest");
+        //     interest-=interest*discount;
+        // }
+        // console.log(interest, "It is final interest amount with discount")
+
+
+         // five question
+        // Determine if a number is positive, negative, or zero.
+
+        // var num=prompt("Enter the number and check the your number is positive or negative or zero");
+        // if(num>0){
+        //     console.log("Positive number");
+        // }else if(num<0){
+        //     console.log("Negative number")
+        // }else {
+        //     console.log("Zero")
+        // }
+
+
+        //  six question
+        //  Write a program to calculate the electricity bill based on the number of units consumed. Use the following conditions for the tariff rates:
+        //  For the first 100 units: ₹3 per unit.
+        //  For the next 200  ₹5 per unit.
+        //  For units above 300: ₹10 per unit.
+        //  Fixed surcharge: ₹50 added to the total bill
+
+        // var unit=prompt("Enter the unit and check your BILL");
+        // if(unit<=100){
+        //     console.log(3*unit+50)
+        // }else if(unit<=200){
+        //     console.log(unit*5+50)
+        // }else if(unit>=300){
+        //     console.log(unit*10+50)
+        // }else {
+        //     console.log("BILL not defined")
+        // }
+
+          //  seven question
+        //  Classify weight as underweight, normal weight, or overweight
+
+        // var weight=prompt("Enter the number check you weight");
+         // if(weight>=50 && weight<=70){
+        //     console.log("underweight");
+
+        // }else if(weight>=70 && weight<=85){
+        //     console.log("normal");
+        // }else if (weight>85){
+        //     console.log("overweight");
+        // }
+
+        //  eight question
+        //  Calculates a person's age in days.
+
+
+        // var age=prompt("Enter the age and check your days")
+        // if(age>=1){
+        //     console.log(age*365)
+        // }else {
+        //     console.log("age not defined")
+        // }
+
+
+           // nine question
+        //  Determines the largest among three numbers.
+
+
+        // var num1=100;
+        // var num2=200;
+        // var num3=300;
+        // if(num1>num2 && num1>num3){
+        //     console.log("The largest number is " , num1)
+        // }else if (num2>num3 && num2>num1){
+        //     console.log("The largest number is " , num2)
+        // }else {
+        //     console.log("The largest number is " , num3)
+        // }
+
+
+        // ten question
+        //  Determines the smallest among three numbers
+
+        // var num1=100;
+        // var num2=200;
+        // var num3=300;
+        // if(num1<num2 && num1<num3){
+        //     console.log("The smallest number is " , num1)
+        // }else if (num2<num3 && num2<num1){
+        //     console.log("The smallest number is " , num2)
+        // }else {
+        //     console.log("The smallest number is " , num3)
+        // }
+
+
+          // eleven quetion
+        //  Simulates a traffic light system, displaying appropriate messages based on input ('red', 'green', 'yellow')
+
+        // var light=prompt("Enter the string check your traffic lights")
+        // if(light=="red"){
+        //     console.log("traffic light message stop")
+        // }else if (light=="yellow"){
+        //     console.log("traffic light message Alert")
+        // }else if (light=="green"){
+        //     console.log("traffic light messge Go")
+        // }else {
+        //     console.log("traffic light not defined")
+        // } 
+
+
+          // twelve question
+        //  check stock is available or not of a particular laptop brand
+
+
+        // var brand=prompt("Enter the brand name and check the stock availble or not")
+        // if(brand==="hp" || brand==="dell" || brand==="lenovo"){
+        //     console.log("available")
+        // }else {
+        //     console.log("not available");
+            
+        // }
+
+
+          // 13 question
+        //  Classifies a person into age groups: infant (0-2), toddler (3-5), child (6-12), teenager (13-17), adult (18+)
+
+
+         // var age=prompt("Enter the number and check your age")
+        // if(age>=0 && age<=2){
+        //     console.log("infant")
+        // }else if(age>=3 && age<=5){
+        //     console.log("toddler")
+        // }else if(age>=6 && age<=12){
+        //     console.log("child")
+        // }else if(age>=13 && age<=17){
+        //     console.log("teenager")
+        // }else if (age>=18){
+        //     console.log("adult")
+        // }
+
+
+
+        
+        // 14 question
+        //  Determines a student's grade based on their score: A (90-100), B (80-89), C (70-79), D (60-69), F (below 60).
+
+
+
+         // var grade=prompt("Enter the number and check your age")
+        // if(grade>=90 && grade<=100){
+        //     console.log("A")
+        // }else if(grade>=80 && grade<=89){
+        //     console.log("B")
+        // }else if(grade>=70 && grade<=79){
+        //     console.log("C")
+        // }else if(grade>=60 && grade<=69){
+        //     console.log("D")
+        // }else if (grade<=60){
+        //     console.log("F")
+        // }else {
+        //     console.log("grade not defined")
+        // } 
+
+
+
+        // 5.html
+
+
+          // First question
+        // check if a number is divisible by 3 & 5 or not.
+
+        // var num=prompt("Enter the number and check the divisible by 3 or 5")
+
+        // if(num%3==0 && num%5==0){
+        //     console.log("divisible by 3 or 5")
+        // }else {
+        //     console.log("not divisible by 3 or 5");
+            
+        // }
+
+
+         // Second question 
+        // Find the commission of sales executies on the basis of the following table. 
+
+
+        //     var com=prompt("Find th commission of sales executies amount");
+        // if(com>0 && com <=300000){
+        //     console.log("0");
+        // }
+        // else if(com>300000 && com<=500000){
+        //     console.log("10000");
+        // }
+        // else if(com>500000 && com<=700000){
+        //     console.log("12500");
+        // }
+        // else if(com>700000 && com<=900000){
+        //     console.log("15000");
+        // }else {
+        //   console.log("Not Defined")
+        // }
+
+
+
+        // Third question
+        // // Find the grade and percentage in the basis following table. 
+
+        //    var per=prompt("Find the grade and percentage in the basis table");
+        // if(per>75 && per <=100){
+        //     console.log("A+");
+        //     console.log("75%")
+        // }
+        // else if(per<=75 && per>60){
+        //     console.log("A");
+        //     console.log("60%")
+        // }
+        // else if(per<=60 && per>45){
+        //     console.log("B");
+        //     console.log("45%")
+        // }
+        // else if(per<=45 && per>33){
+        //     console.log("C");
+        //     console.log("33%")
+        // }
+        // else if(per<=33 && per>=0){
+        //     console.log("Fail");
+        // }else {
+        //   console.log("Not Defined")
+        // }
+
+
+         // Four question
+        // A. Find the largest number 
+        // B. Find the smallest number 
+
+
+        // var num1=30;
+        // var num2=15;
+        // var num3=10;
+        // if(num1>num2 && num1>num3){
+        //     console.log("the largest number is " , num1)
+        // }else if (num2>num1 && num2>num3){
+        //     console.log("the largest number is " , num2)
+        // }else if (num3>num1 && num3>num2) {
+        //     console.log("the largest number is " , num3)
+        // } if(num1<num2 && num1<num3){
+        //     console.log("the smallest number is " , num1)
+        // }else if (num2<num1 && num2<num3){
+        //     console.log("the smallest number is " , num2)
+        // }else if (num3<num1 && num3<num2) {
+        //     console.log("the smallest number is " , num3)
+        // }else {
+        //     console.log("number not defined")
+        // }
+
+
+         // var weight = parseFloat(prompt("Enter your weight in kilograms (kg):"));
+        // var height = parseFloat(prompt("Enter your height in meters (m):"));
+
+        // var BMI = weight / (height * height);
+        // console.log("Your BMI is: " + BMI.toFixed(2));
+
+        // if (BMI < 18.5) {
+        //     console.log("Underweight");
+        // } else if (BMI >= 18.5 && BMI <= 24.9) {
+        //     console.log("Normal");
+        // } else if (BMI >= 25.0 && BMI <= 29.9) {
+        //     console.log("Overweight");
+        // } else if (BMI >= 30.0 && BMI <= 39.9) {
+        //     console.log("Obese");
+        // } else if (BMI >= 40.0) {
+        //     console.log("Severely Obese");
+        // } else {
+        //     console.log("BMI not defined");
+        // }
+
+
+
+           // first question
+    //   GST calculation on the basis of the following table
+
+    //   var category=prompt("Enter the category")
+    //   var amount=prompt("Enter the amount")
+    //   var state=prompt("Enter the state")
+    //   if(category=="A"){
+    //     console.log(amount1= 10000+amount*5/100)
+    //   }else if(category=="B"){
+    //     console.log(amount1= 10000+amount*12/100)
+    //   }else if(category=="C"){
+    //     console.log(amount1= 10000+amount*18/100)
+    //   }else if(category=="D"){
+    //     console.log(amount1= 10000+amount*28/100)
+    //   }
+    //   if(state=="rajasthan"){
+    //     console.log("rajasthan")
+    //   }else if (category=="A"){
+    //     console.log("SGST=5250")
+    //     console.log("OGST=5250")
+    //     console.log("out of state")
+    //   }else if (category=="B"){
+    //      console.log("SGST=5600")
+    //     console.log("OGST=5600")
+    //     console.log("out of state")
+    //   }else if (category=="C"){
+    //      console.log("SGST=5900")
+    //     console.log("OGST=5900")
+    //     console.log("out of state")
+    //   }else if (category=="D"){
+    //      console.log("SGST=6400")
+    //     console.log("OGST=6400")
+    //     console.log("out of state")
+    //   }
+
+
+
+    // second question
+    //    calculate the electricity bill on the following table
+
+    //   var unit=prompt("Enter the unit")
+    //   var season=prompt("Enter the season")
+    //   var area=prompt("Enter the area")
+    //   var charge=prompt("Enter the charge per unit")
+    //   console.log(unit*charge)
+    //   if(season=="winter"){
+    //   }else if ("summer"){
+    //   }
+    //   if(area=="v"){
+    //   }else if (area=="c"){
+    //   }
+    //   if(unit>=0 && unit<=300){
+    //     console.log("Electricity Charge Bill")
+    //   }else if (unit>300){
+    //     console.log("Elctricity Charge Bill")
+    //   }
+
+
+
+    //7.html  (Loop)
+
+
+      // first question
+
+        // 1 se 10 tak even and odd krana he ANd output 10 time sabke alag alag nikalne he 
+
+
+    // for(var i=1; i<=10; i++){
+    //     if(i%2==0){
+    //         console.log(i , "Even")
+    //     }else {
+    //         console.log(i , "Odd")
+    //     }
+    // }
+
+
+    // second question
+
+
+    // mujhe 1 se 10 tak ke sabhi i ko console krwana he with loop
+
+
+    // for(var i=1; i<=10; i++){
+    //     console.log(i)
+    // }
+
+
+
+    //third question
+
+    // mujhe 10 se 1 tak ke sabhi i ko console krwana he with loop
+
+    // for(var i=10; i>0; i--){
+    //     console.log(i)
+    // }
+
+
+    // four question
+
+    // 1 se 100 tak ke sare number print krwane he jo 3 and 5 se divisible ho
+
+    // for(var i=1; i<=100; i++){
+    //     if(i%3==0 && i%5==0){
+    //         console.log(i)
+    //     }
+    // }
+
+
+    // five question
+
+    // 1 se 100 tak ke sare odd and even number ka print nikalna he 
+
+
+    // var evensum=0;
+    // var oddsum=0;
+
+    // for(var i=1; i<=100; i++){
+    //     if(i%2==0){
+    //         console.log(i ,"even number ");
+    //         evensum+=i
+    //     }else{
+    //         console.log(i , "odd number")
+    //         oddsum+=i
+    //     }
+    // }
+    // console.log("even sum " , evensum )
+    // console.log("odd sum " , oddsum)
+
+
+
+    // six question
+
+    // factorial nikalna he number ka
+    
+
+    var num=parseInt(prompt("Enter the number and check the factorial"));
+    var factorial=1;
+    for(var i=1; i<=num; i++){
+        factorial*=i
+    }
+    console.log( "number is " , num , " and factorial is " , factorial)
+
+
+
+    //  seven question
+
+    // factorial reverse nikalna he number ka    //   same hi rahega hamesha factorial reverse chalane ke baad bhi  //
+    
+
+    // var num=parseInt(prompt("Enter the number and check the factorial"));
+    // var factorial=1;
+    // for(var i=num; i>=1; i--){
+    //     factorial*=i
+    // }
+    // console.log( "number is " , num , " and factorial is " , factorial)
+
+
+    
+
+    // 8.html  (Loop)
+
+
+      // first question
+
+    // Write a for loop to print numbers from user defined range using prompt
+
+
+    // var start=parseInt(prompt("Enter the start number "))
+    // var end=parseInt(prompt("Enter the end number and check your loop"))
+    // for(var i=start; i<=end; i++){
+    //   console.log(i)
+    // }
+
+
+
+     // second question
+
+    // Write a for loop to print numbers from user defined range in reverse order using prompt
+
+
+    // var start=parseInt(prompt("Enter the start number "))
+    // var end=parseInt(prompt("Enter the end number and check your loop"))
+    // for(var i=end; i>start; i--){
+    //   console.log(i)
+    // }
+
+
+
+     // 3 question
+
+    // Write a for loop to print the multiplication table of a given number using prompt
+
+    
+    // var num=parseInt(prompt("Enter the number and check your table"))
+    // // console.log(num)
+    // for(var i=1; i<=10; i++){
+    //   console.log(num*i)
+    
+    // }
+
+
+
+      // 4 question
+
+    // Write a for loop to print every third number from 1 to 30. (user defined range using prompt)
+
+
+    // var start=parseInt(prompt("Enter the start number"))
+    // var end=parseInt(prompt("Enter the end  number and check your loop"))
+
+    // for(var i=start; i<=end; i+=3){
+    //   console.log(i)
+    // }
+    // console.log(start , end)
+
+
+
+      // 5 question
+
+    // Write a for loop to calculate the sum of numbers from 1 to 100. (user defined range using prompt)
+
+
+    // var start=parseInt(prompt("Enter the start number"))
+    // var end=parseInt(prompt("Enter the end number and cehck your sum"))
+    // var sum=0;
+
+    // for(var i=start; i<=end; i++){
+    //   sum+=i
+    //   console.log(i)
+    // }
+    // // console.log(start , end)
+    // console.log(sum)
+
+
+
+        // 6 question
+
+    // Write a for loop to calculate the sum of numbers from 1 to 100 but stop adding when value exceed 2500
+
+
+
+    // var start=parseInt(prompt("Enter the start number"))
+    // var end = parseInt(prompt("Enter the end number and check your loop"))
+    // var sum=0;
+
+    // for(var i=start; i<=end; i++){
+    //   sum+=i
+    //   if(sum>2500){
+    //   break
+    // //  console.log(sum)
+    //   }
+    // }
+    // console.log(sum)
+
+
+      // 9 question
+
+    // Write a for loop to calculate the average of numbers from 1 to 50. 
+
+
+    // var start=parseInt(prompt("Enter the start number"))
+    // var end = parseInt(prompt("Enter the end number and check your average"))
+    // var sum=0;
+    // var count=0;
+
+    // for(var i=start; i<=end; i++){
+    //   sum+=i
+    //   count++
+      
+    // }
+    // console.log(sum/count)
+
+
+
+    
+    // 10 question
+
+    // Write a for loop to calculate the sum of squares of numbers from 1 to 10
+
+
+    // // var start=parseInt(prompt("Enter the start number"))
+    // // var end = parseInt(prompt("Enter the end number and check your squares sum"))
+    // var sum=0;
+    // var square=1;
+
+    // for(var i=1; i<=10; i++){
+    //   square=i*i
+    //   sum+=square
+    //   console.log(i)
+    // }
+    // console.log(square , sum)
+
+
+
+
+    // 11 question
+
+    // Write a for loop to print numbers from 1 to 100, but replace mulples of 3 with "web" and mulples of 5 with "app". 
+
+
+    // var start=parseInt(prompt("Enter the start number"))
+    // var end = parseInt(prompt("Enter the end number and check your loop"))
+
+  //   for(var i=start; i<=end; i++){
+
+  //      if (i%3==0 && i%5==0){
+  //       console.log(i,"web and app")
+        
+  //   }else if (i%3==0 ){
+  //     console.log(i, "web")
+  //   }else if (i%5==0){
+  //     console.log(i, "app")
+  //   }else {
+  //     console.log("not defined")
+  //   }
+  // }
+    // console.log(i , start , end)
+
+
+
+     // 12 question
+
+
+    // Write a for loop to print even numbers from 2 to 20. (user defined range using prompt)
+
+
+    // var start=parseInt(prompt("Enter the start number"))
+    // var end = parseInt(prompt("Enter the end number and check your even numbers"))
+
+    // for(var i=start; i<=end; i++){
+    //   if(i%2==0){
+    //     console.log( i, "Even number ")
+    //   }
+    // }
+
+
+
+     // 13 question
+
+    // Write a for loop to print numbers divisible by 5 from 50 to 100.
+
+
+
+    // for(var i=50; i<=100; i++){
+    //   if(i%5==0){
+    //     console.log(i, "divisible by 5")
+    //   }
+    // }
+
+
+
+    // 9.html  (Loop)
+
+
+     //   first queston
+
+    // 100 se 200 ke odd number ka averae nikalo
+
+
+    // var average=0;
+    // var count=0;
+    // var sum=0;
+
+    // for(var i=100; i<=200; i++){
+    //   if(i%2!==0){
+    //     console.log(i, "odd number")
+    //   }
+    //   sum+=i
+    //   count++
+    //   // console.log(sum/count)
+
+    // }
+    // console.log("Average is " , sum/count)
+
+
+
+     // second question
+
+    // 1 se 50 tak ke bich ke odd number ka cube nikalo
+
+
+    // var cube=0;
+    // for(var i=1; i<=50; i++){
+    //   if(i%2!==0){
+    //     console.log(i, "odd number")
+    //     cube=i*i*i
+    //   }
+    // }
+    // console.log(cube)
+
+
+
+     // third question
+
+    // 1 se 50 tak me jo 5 se divisible ho usme sqaure karke sum nikalo
+
+
+
+    // var sum=0;
+    // var square=1;
+
+    // for(var i=1; i<=50; i++){
+    //   if(i%5==0){
+    //     console.log(i, "divisible by 5")
+    //     square=i*i
+    //     sum+=i
+      
+    //   }
+      
+    // }
+    // console.log(sum)
+
+
+    // four question
+
+    // 1 se 50 tak ke bich ke even number ka sum nikalo
+
+
+
+    // var evensum=0;
+    // for(var i=1; i<=50; i++){
+    //   if(i%2==0){
+    //     console.log(i, "Even number")
+    //     evensum+=i
+    //   }
+    // }
+    // console.log(evensum);
+
+
+
+    
+    
+
+
+
+
+
+    
+
+
+
+
+ 
+
+
+      
+
+
+    
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        
+    </script>
+    
+</body>
+</html>

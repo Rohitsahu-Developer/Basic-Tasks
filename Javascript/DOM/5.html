@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        } 
+        /* .box { */
+            /* margin:  auto; */
+            /* width: 400px; */
+            /* height: 400px; */
+            /* border: 2px black solid; */
+            /* display: inline-block; */
+            /* margin: 40px auto; */
+        /* } */
+        /* button { */
+            /* display: block; */
+            /* margin: 20px auto; */
+            /* font-size: 40px; */
+        /* } */
+       .btn {
+        padding: 10px;
+        margin: 40px auto;
+        display: block;
+       }
+       #overlay {
+        width: 100%;
+        height: 100%;
+        position: fixed;
+        top: -50px;
+        left: 0;
+        background-color: rgba(0, 0, 0, 0.6);
+        opacity: 0;
+        visibility: hidden;
+        transition: 300ms;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       }
+       .box {
+        width: 400px;
+        height: 600px;
+        background-color: white;
+
+       }
+    </style>
+
+    
+</head>
+<body>
+    <!-- <input type="text"  id="inp" onkeyup="demo()">
+     <h1 id="res"></h1>
+    <script>
+        var inpbox = document.getElementById("inp");
+        var resbox = document.getElementById("res");
+        
+        function demo(){
+            console.log(inpbox.value)
+            resbox.innerText = inpbox.value
+        } -->
+    <!-- </script> -->
+
+    <!-- <div id="first">
+        <img src="https://media.istockphoto.com/id/1550071750/photo/green-tea-tree-leaves-camellia-sinensis-in-organic-farm-sunlight-fresh-young-tender-bud.jpg?s=612x612&w=0&k=20&c=RC_xD5DY5qPH_hpqeOY1g1pM6bJgGJSssWYjVIvvoLw=" width="100%" height="100%" alt="">
+    </div>
+    <button onclick="moveImg()">move image</button>
+    <div id="second"></div>
+
+    <script>
+        var first = document.getElementById("first");
+        var second = document.getElementById("second");
+
+        function moveImg(){
+            second.innerHTML=first.innerHTML;
+            first.innerHTML=""; 
+        }
+ -->
+        
+    <!-- </script> -->
+
+    <!-- <div class="box"></div>
+    <button onclick="btn1()">Btn1</button>
+    <button onclick="btn2()">Btn2</button>
+
+    <script>
+        var boxes = document.getElementsByClassName("box");
+        console.log(boxes);
+
+        function btn1(){
+            boxes[0].style.height="500px";
+            boxes[0].style.backgroundColor="red"
+        }
+        function btn2(){
+            boxes[0].style.height="";
+            boxes[0].style.backgroundColor="";
+        } -->
+        
+    <!-- </script> -->
+
+
+    <button class="btn" onclick="openoverlay()">Open</button>
+    <div id="overlay">
+        <div class="box">
+            <button class="btn" onclick="closeoverlay()">Close</button>
+        </div>
+    </div>
+    
+    <script>
+        var overlay = document.getElementById("overlay");
+
+        function openoverlay (){
+            overlay.style.opacity=1;
+            overlay.style.visibility="visible";
+            overlay.style.top=0;
+        }
+        function closeoverlay(){
+            overlay.style.opacity="";
+            overlay.style.visibility="";
+            overlay.style.top="";
+        }
+    </script>
+</body>
+</html>

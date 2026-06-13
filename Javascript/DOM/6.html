@@ -1,0 +1,107 @@
+1st method multiple button using
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 400px;
+            height: 400px;
+            border: 2px black solid;
+            margin: 40px auto;
+            
+        }
+        button {
+            margin-left: 200px;
+            /* margin: 20px auto; */
+            font-size: 40px;
+            
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+
+    <button onclick="btn1()">Red</button>
+    <button onclick="btn2()">Blue</button>
+    <button onclick="btn3()">Green</button>
+    <button onclick="btn4()">Reset</button>
+
+    <script>
+        
+        var boxes = document.getElementsByClassName("box");
+
+        function btn1 (){
+            boxes[0].style.backgroundColor="red";
+        }
+          function btn2 (){
+            boxes[0].style.backgroundColor="blue";
+        }
+          function btn3 (){
+            boxes[0].style.backgroundColor="green";
+        }
+          function btn4 (){
+            boxes[0].style.backgroundColor="";
+        }
+    </script>
+    
+</body>
+</html> -->
+
+
+<!-- second method using single button / -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+        }
+        #box {
+            width: 400px;
+            height: 400px;
+            border: 2px black solid;
+        }
+        button {
+            font-size: 23px;
+            padding: 5px;
+        }
+    </style>
+
+</head>
+<body>
+    <div id="box"></div>
+
+    <button onclick="changecolor('red')">Red</button>
+    <button onclick="changecolor('blue')">Blue</button>
+    <button onclick="changecolor('green')">Green</button>
+    <button onclick="changecolor('')">Reset</button>
+    
+
+    <script>
+        var box = document.getElementById("box");
+        
+        function changecolor(color_name){
+            box.style.backgroundColor=color_name;
+
+        }
+    </script>
+</body>
+</html>

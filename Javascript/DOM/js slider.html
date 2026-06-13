@@ -1,0 +1,182 @@
+<!-- 2 images slide karwana -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 800px;
+            height: 400px;
+            box-shadow:  rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            margin:  40px auto;
+            display: flex;
+            gap: 5px;
+            overflow: hidden;
+        }
+        .items {
+            width: 50%;
+            height: 100%;
+            flex-shrink: 0;
+            transform: translateX(0);
+            transition: 0.7s;
+        }
+        .items img {
+            width: 100%;
+            height: 100%;
+            
+        }
+        .btn-container {
+            text-align: center;
+        }
+        button {
+            background-color: teal;
+            border: none;
+            border-radius: 10px;
+            padding: 4px 6px;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items">
+            <img src="https://picsum.photos/id/237/200/300" alt="">
+        </div>
+                <div class="items">
+            <img src="https://picsum.photos/id/238/200/300" alt="">
+        </div>
+                <div class="items">
+            <img src="https://picsum.photos/id/239/200/300" alt="">
+        </div>
+                <div class="items">
+            <img src="https://picsum.photos/id/240/200/300" alt="">
+        </div>
+    </div>
+    
+    <div class="btn-container">
+        <button onclick="slideprev()">Prev</button>
+        <button onclick="slidenext()">Next</button>
+    </div>
+
+    <script>
+        var items= document.getElementsByClassName("items");
+        var poe = 0;
+        function slidenext (){
+            poe++
+            if (poe > items.length-1){
+                poe=0;
+            }
+            for (var image of items ){
+                image.style.transform=`translateX(-${200*poe}%)`
+            }
+        }
+        function slideprev (){
+            if (poe==0) {
+                poe=items.length;
+                
+            }
+            poe--
+            
+            for (var image of items ){
+                image.style.transform=`translateX(-${200*poe}%)`
+            }
+        }
+    </script>
+</body>
+</html> -->
+
+
+<!-- 1 images slide karwana  -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 800px;
+            height: 400px;
+            box-shadow:  rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            margin:  40px auto;
+            display: flex;
+            gap: 5px;
+            overflow: hidden;
+        }
+        .items {
+            width: 100%;
+            height: 100%;
+            flex-shrink: 0;
+            transform: translateX(0);
+            transition: 0.7s;
+        }
+        .items img {
+            width: 100%;
+            height: 100%;
+            
+        }
+        .btn-container {
+            text-align: center;
+        }
+        button {
+            background-color: teal;
+            border: none;
+            border-radius: 10px;
+            padding: 4px 6px;
+            color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items">
+            <img src="https://picsum.photos/id/237/200/300" alt="">
+        </div>
+                <div class="items">
+            <img src="https://picsum.photos/id/238/200/300" alt="">
+        </div>
+                <div class="items">
+            <img src="https://picsum.photos/id/239/200/300" alt="">
+        </div>
+                <div class="items">
+            <img src="https://picsum.photos/id/240/200/300" alt="">
+        </div>
+    </div>
+    
+    <div class="btn-container">
+        <button onclick="slideprev()">Prev</button>
+        <button onclick="slidenext()">Next</button>
+    </div>
+
+    <script>
+        var items= document.getElementsByClassName("items");
+        var poe = 0;
+        function slidenext (){
+            poe++
+            if (poe > items.length-1){
+                poe=0;
+            }
+            for (var image of items ){
+                image.style.transform=`translateX(-${100*poe}%)`
+            }
+        }
+        function slideprev (){
+            if (poe==0) {
+                poe=items.length;
+                
+            }
+            poe--
+            
+            for (var image of items ){
+                image.style.transform=`translateX(-${100*poe}%)`
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // question 1 
+
+        // mujhe 2 object bnanane he bina array ke
+
+
+        // var student1 = {
+        //     name: "rohit",
+        //     f_name: "dhanraj sahu",
+        //     age: 18,
+        //     gender: "male",
+        //     contact: 234245365
+        // }
+        // console.log(student1.name)
+        // console.log(student1["name"]);
+        
+        // var student2 = {
+        //     name: "divya",
+        //     f_name: "mnoj",
+        //     age: 15,
+        //     gender: "female",
+        //     contact: 35423445
+        
+        // }
+        //  console.log(student2.name)
+        // console.log(student2["name"]);
+        // console.log(student2)
+
+
+        // 2 question 
+
+        // mujhe 4 object bnane he with array (array of object bnana he )
+
+
+        // var st1 = {
+        //     name: "rohit",
+        //     age: 30
+        // }
+        // var st2 = {
+        //     name: "rohit",
+        //     age: 30
+        // }
+        // var st3 = {
+        //     name: "rohit",
+        //     age: 30
+        // }
+        // var st4 = {
+        //     name: "rohit",
+        //     age: 30
+        // }
+
+        // var student =[st1, st2, st3, st4]
+        // console.log(student)
+        
+        // console.log(student[3].name)
+
+
+
+        // loop ka use 
+
+
+        //   var st1 = {
+        //     name: "rohit",
+        //     age: 30
+        // }
+        // var st2 = {
+        //     name: "rohit",
+        //     age: 30
+        // }
+        // var st3 = {
+        //     name: "rohit",
+        //     age: 30
+        // }
+        // var st4 = {
+        //     name: "rohit",
+        //     age: 30
+        // }
+
+        // var student =[st1, st2, st3, st4]
+
+        // for(var i=0; i<student.length; i++){
+        //     console.log(student[i].name)
+        // }
+        // // console.log(student)
+        
+        // // console.log(student[3].name)
+
+
+
+//           3 question
+
+//         array of object me age ka average nikalna he 
+
+        
+//         var sum=0;
+//         var count=0;
+
+ 
+    //         const students = [
+    //   { name: "Aarav Sharma", age: 14, city: "Jaipur", gender: "Male"  },
+    //   { name: "Riya Verma", age: 13, city: "Delhi", gender: "Female" },
+    //   { name: "Karan Mehta", age: 15, city: "Mumbai", gender: "Male" },
+    //   { name: "Sneha Gupta", age: 14, city: "Kolkata", gender: "Female" },
+    //   { name: "Aditya Singh", age: 16, city: "Chennai", gender: "Male" },
+    //   { name: "Pooja Patel", age: 15, city: "Ahmedabad", gender: "Female" },
+    //   { name: "Rahul Yadav", age: 14, city: "Lucknow", gender: "Male" },
+    //   { name: "Ananya Nair", age: 13, city: "Bengaluru", gender: "Female" }
+    
+    // ];
+// //    for(var i=0; i<students.length; i++){
+// //     sum+=students[i].age
+// //     count++
+// // }
+// //    console.log(sum/count)
+
+
+//    for(st of students){
+//     sum+=st.age
+//    }
+//    console.log(sum/students.length)
+
+
+// 4 question
+
+
+// mujhe male and female find krne he 
+
+
+
+
+//          const students = [
+//   { name: "Aarav Sharma", age: 14, city: "Jaipur", gender: "Male"  },
+//   { name: "Riya Verma", age: 13, city: "Delhi", gender: "Female" },
+//   { name: "Karan Mehta", age: 15, city: "Mumbai", gender: "Male" },
+//   { name: "Sneha Gupta", age: 14, city: "Kolkata", gender: "Female" },
+//   { name: "Aditya Singh", age: 16, city: "Chennai", gender: "Male" },
+//   { name: "Pooja Patel", age: 15, city: "Ahmedabad", gender: "Female" },
+//   { name: "Rahul Yadav", age: 14, city: "Lucknow", gender: "Male" },
+//   { name: "Ananya Nair", age: 13, city: "Bengaluru", gender: "Female" }
+  
+// ];   
+
+// // for (st of students){
+// //     if(st.gender=="Male"){
+// //         male++
+// //     }else {
+// //         female++
+// //     }
+// // }
+// var male=0;
+// var female=0;
+// var sum=0;
+
+// for(st of students){
+//     sum +=st.age
+//     st.gender=="Male" ? male++ : female++  // ternary operator
+       // condition ? true hone par kaam : false hone par kaam
+// }
+// console.log("Average is " +sum/students.length);
+// console.log("Total male " +male);
+// console.log("Total female " +female);
+
+
+
+
+    // 5 question
+
+
+    // function in object bnana he 
+
+
+
+    //  var obj={
+    //         name: "Bhagirath",
+    //         age: 40,
+    //         gender: "Male",
+    //         city: "Jaipur",
+        //     getdata: function (){
+        //         // console.log("The age of " + obj.name+ " is " + obj.age)
+        //         // ES6 template literals
+        //         console.log(`The age of  ${this.name} is ${this.age}` )
+        //     }
+        // }
+        
+        //   var obj2={
+        //     name: "Rohit",
+        //     age: 20,
+        //     gender: "Male",
+        //     city: "Jaipur",
+        //     getdata: function (){
+        //         // console.log("The age of " + obj.name+ " is " + obj.age)
+        //         // ES6 template literals
+        //         console.log(`The age of  ${this.name} is ${this.age}` )
+        //     }
+        // }
+        // // // console.log(obj)
+        // // obj.getdata();
+        // // // console.log(Math.sqrt(64))
+
+
+
+        // 6 question
+
+        // mujhe isme percentage nikalni he 
+
+
+        // var percentage=0;
+// var sum=0;
+
+//       const students = [
+//   { name: "Aarav Sharma", age: 14, city: "Jaipur", gender: "Male" , sub: 60 },
+//   { name: "Riya Verma", age: 13, city: "Delhi", gender: "Female" , sub: 72 },
+//   { name: "Karan Mehta", age: 15, city: "Mumbai", gender: "Male" , sub: 66 },
+//   { name: "Sneha Gupta", age: 14, city: "Kolkata", gender: "Female" , sub: 82 },
+//   { name: "Aditya Singh", age: 16, city: "Chennai", gender: "Male" , sub: 42},
+//   { name: "Pooja Patel", age: 15, city: "Ahmedabad", gender: "Female" , sub: 88 },
+ 
+  
+// ];
+// for(st of students){
+//     sum+=st.sub
+
+
+// }
+// console.log(sum/600*100)
+
+
+// 7 question  
+
+
+// mujhe array of object bnana he and name console krwana he 
+
+
+//      const students = [
+//   { name: "Aarav Sharma", age: 14, city: "Jaipur", gender: "Male"  },
+//   { name: "Riya Verma", age: 13, city: "Delhi", gender: "Female" },
+//   { name: "Karan Mehta", age: 15, city: "Mumbai", gender: "Male" },
+//   { name: "Sneha Gupta", age: 14, city: "Kolkata", gender: "Female" },
+//   { name: "Aditya Singh", age: 16, city: "Chennai", gender: "Male" },
+//   { name: "Pooja Patel", age: 15, city: "Ahmedabad", gender: "Female" },
+//   { name: "Rahul Yadav", age: 14, city: "Lucknow", gender: "Male" },
+//   { name: "Ananya Nair", age: 13, city: "Bengaluru", gender: "Female" }
+  
+// ];
+
+// // console.log(students.name)
+
+// for(var i=0; i<students.length; i++){
+//     console.log(students[i].name)
+// }
+
+
+
+
+// 8 question
+
+
+// mujhe array of object me 10,000 se jyada salary wale ko print krwana he 
+
+
+
+//      var newArray=[];
+//      const students = [
+//   { name: "Aarav Sharma", age: 14, city: "Jaipur", gender: "Male" , salary: 50000 },
+//   { name: "Riya Verma", age: 13, city: "Delhi", gender: "Female" , salary: 40000},
+//   { name: "Karan Mehta", age: 15, city: "Mumbai", gender: "Male" , salary:  20000},
+//   { name: "Sneha Gupta", age: 14, city: "Kolkata", gender: "Female" , salary: 10000},
+//   ];
+//     for( var i=0; i<students.length; i++){
+//     if(students[i].salary>10000){
+//     newArray.push(students[i])
+//     }
+//   }
+//     console.log(newArray)
+
+
+
+// 9 question
+
+
+// mujhe sabse lowest price nikalni he
+
+
+// var lowprice =0;
+
+//      const students = [
+//   { name: "Aarav Sharma", age: 14, city: "Jaipur", gender: "Male" , product : "keyboard" , price: 400 },
+//   { name: "Riya Verma", age: 13, city: "Delhi", gender: "Female" , product : "printer" , price: 300},
+//   { name: "Karan Mehta", age: 15, city: "Mumbai", gender: "Male" , product : "moniter" , price: 200},
+//   { name: "Sneha Gupta", age: 14, city: "Kolkata", gender: "Female" , product : "mouse" , price: 100},
+  
+  
+// ];
+
+//     var lowprice=students[0].price;
+
+//     for(var i=1; i>students.length; i++){
+//         if(lowprice>students[i].price){
+//             lowprice=students[i].price
+//         }
+//     }
+//     console.log(lowprice)
+
+
+// 2nd method 
+
+
+// const students = [
+//   { name: "Aarav Sharma", age: 14, city: "Jaipur", gender: "Male" , product : "keyboard" , price: 400 },
+//   { name: "Riya Verma", age: 13, city: "Delhi", gender: "Female" , product : "printer" , price: 300},
+//   { name: "Karan Mehta", age: 15, city: "Mumbai", gender: "Male" , product : "moniter" , price: 200},
+//   { name: "Sneha Gupta", age: 14, city: "Kolkata", gender: "Female" , product : "mouse" , price: 100},
+// ];
+
+// let minPrice = students[0].price;   // pehle element ki price se start
+// let minProduct = students[0].product;
+
+// for (let i = 1; i < students.length; i++) {
+//   if (students[i].price < minPrice) {
+//     minPrice = students[i].price;
+//     minProduct = students[i].product;
+//   }
+// }
+
+// console.log("Sabse chhoti price:", minPrice, "Product:", minProduct);
+
+
+
+    </script>
+    
+</body>
+</html>

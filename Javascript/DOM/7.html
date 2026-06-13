@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="password" id="pass_inp">
+    <button onclick="togglepassword()" id="btn">Show password</button>
+    
+    <script>
+        var pass_inp = document.getElementById("pass_inp");
+        var btn=document.getElementById("btn");
+
+        function togglepassword(){
+            // console.log(pass_inp.type);
+            if(pass_inp.type == "password"){
+                pass_inp.type="text";
+                btn.innerText="Hide password";
+            }else {
+                pass_inp.type="password";
+                btn.innerText="show password";
+            }
+            
+        }
+    </script>
+    
+</body>
+</html>

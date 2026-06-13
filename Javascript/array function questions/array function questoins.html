@@ -1,0 +1,84 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+      const add= (a,b)=> a+b;
+      //const add= (a,b)=> {
+    //   return a+b
+      //}
+
+    //   function add(a,b) {
+        // return a+b;
+    //   }
+
+    const c = add (4,2);
+    console.log(c);
+    
+    </script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <button id ="btn">Click me</button> -->
+    <script>
+        // const btn = document.querySelector("#btn");
+        // btn.addEventListener(
+        //     "click",
+        //     () => {
+        //         console.log('hellow');
+                
+        //     }
+        // )
+        // setInterval(
+        //     () => console.log('hii'),
+        //     1000
+            
+        // );
+        // const add = (a,b) => a+b;
+        // const add = (a,b) => {
+        //     return a+b;
+        // }
+
+
+
+       const obj = {
+  user_name: "john",
+  gender: "M",
+  age: 40,
+  city: "jaipur",
+
+  getData: function () {
+
+    // 1️⃣ Direct call – this = obj
+    console.log("Direct this:", this);
+
+    // 2️⃣ setTimeout with arrow function – this = obj
+    setTimeout(() => {
+      console.log("After 3 sec (arrow):", this);
+    }, 3000);
+
+    // 3️⃣ Another arrow function
+    setTimeout(() => {
+      console.log("After 5 sec (arrow):", this);
+    }, 5000);
+  }
+};
+
+// Function call
+obj.getData();
+
+    </script>
+</body>
+</html>

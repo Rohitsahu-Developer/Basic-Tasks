@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <input type="color" id="colorpicker">
+    <button onclick="changecolor()">chose color</button><hr>
+    <input type="text" id="input1" onchange="getvalue1()" placeholder="To"><hr>
+    <input type="text" id="input2" onchange="getvalue2()" placeholder="From"><hr>
+    <input type="text" id="input3" onchange="getvalue3()" placeholder="Address"><hr>
+    <input type="text" id="input4" onchange="getvalue4()" placeholder="Contact"><hr>
+
+    <button onclick="increase()">+</button>
+    <button onclick="decrease()">-</button>
+   
+
+    <br><br><br><br>
+
+
+
+    <input type="text" id="output1" placeholder="To"><hr>
+    <input type="text" id="output2" placeholder="From"><hr>
+    <input type="text" id="output3" placeholder="Address"><hr>
+    <input type="text" id="output4" placeholder="Contact">
+
+    <script>
+       
+        function getvalue1(){
+            var input = document.getElementById("input1");
+            var output = document.getElementById("output1");
+            output.value = input.value;  
+            input.value = "";            
+        }
+
+        function getvalue2(){
+            var input = document.getElementById("input2");
+            var output = document.getElementById("output2");
+            output.value = input.value;
+            input.value = "";
+        }
+
+        function getvalue3(){
+            var input = document.getElementById("input3");
+            var output = document.getElementById("output3");
+            output.value = input.value;
+            input.value = "";
+        }
+
+        function getvalue4(){
+            var input = document.getElementById("input4");
+            var output = document.getElementById("output4");
+            output.value = input.value;
+            input.value = "";
+        }
+        function changecolor(){
+            var color=document.getElementById("colorpicker").value;
+            document.body.style.backgroundColor=color;
+        }
+        function increase(){
+            fontSize += 2;
+            document.getElementById("mainbody").style.fontSize=fontSize + "px"
+        }
+        function decrease(){
+            fontSize -=2;
+            if(fontSize<8) fontSize =8;
+            document.getElementById("mainbody").style.fontSize=fontSize - "px"
+        }
+    </script>
+</body>
+</html>

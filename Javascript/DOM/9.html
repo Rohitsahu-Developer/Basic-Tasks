@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box {
+            width: 400px;
+            height: 300px;
+            box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+            margin: 40px auto;
+        }
+        .container {
+            text-align: center;
+        }
+        .active {
+            background-color: teal;
+            color: white;
+            text-align: center;
+            padding-top: 40px;
+            transform: scale(1.2);
+            transition: 0.8s;
+        }
+    </style>
+</head>
+<body>
+    <div id="box"></div>
+    
+    <div class="container">
+        <button onclick="addstyle()">Add</button>
+        <button onclick="removestyle()">Remove</button>
+        <button onclick="toggleHandler()">Toggle</button>
+    </div>
+    
+    <script>
+        var box = document.getElementById("box")
+        // console.log(box);
+
+        function addstyle(){
+            box.classList.add('active')
+            // box.style.backgroundColor= "teal";
+            // box.style.transform= 'scale(1.2)';
+            // box.style.transition= '0.7s'
+        }
+         function removestyle(){
+            box.classList.remove('active')
+            // box.style.backgroundColor= "";
+            // box.style.transform= '';
+            // box.style.transition= '0.7s';
+        }
+        
+        function toggleHandler (){
+            box.classList.toggle("active")
+            box.style.transition= '0.7s';
+        }
+        
+    </script>
+    
+</body>
+</html>

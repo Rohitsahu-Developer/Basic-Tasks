@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+    <title>Document</title>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    .parent {
+        width: 600px;
+        margin: 100px auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    h1 {
+        font-size: 100px;
+        font-family: monospace;
+    }
+    button {
+        font-size: 20px;
+        padding: 10px;
+        margin-top: 10px;
+    }
+</style>
+<body>
+    <div class="parent">
+        <h1 id="count-box">0</h1>
+        <button onclick="Inc()">Inc</button>
+        <button onclick="Disc()">Disc</button>
+        <script>
+            var countbox = document.getElementById("count-box")
+            var counter = 0;
+
+            function Inc(){
+                if (counter == 10) return; // end
+                counter++;
+                countbox.innerText=counter; // 1
+            }
+            
+            function Disc(){
+                if (counter == 0) return;
+
+                counter--;
+                countbox.innerText=counter;
+            }
+        </script>
+    </div>
+</body>
+</html>

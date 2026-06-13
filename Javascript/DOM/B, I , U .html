@@ -1,0 +1,223 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="inp-box">
+    <h1></h1>
+    <script>
+        var inpbox = document.querySelector("#inp-box");
+        var res = document.querySelector("h1");
+
+        inpbox.addEventListener(
+            "keyup",
+            function (e){
+                // console.log(e);
+                // console.log(e.key);
+                if(e.key=="Enter"){
+                    // console.log(inpbox.value);
+                    res.innerText=inpbox.value;
+                    inpbox.value="";
+                    
+                }
+                
+            }
+        )
+    </script>
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Format</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        textarea {
+            width: 600px;
+            display: block;
+            margin: 40px auto;
+            min-height: 300px;
+            padding: 10px;
+        }
+        .bold {
+            font-weight: bold;
+        }
+        .italic {
+            font-style: italic;
+        }
+        .underline {
+            text-decoration: underline; 
+        }
+        .tool-bar {
+            width: 600px;
+            margin: 20px auto;
+            display: flex;
+            gap: 10px;
+        }
+        .active {
+            background-color: lightblue;
+            border: none !important;
+        }
+        .tool-bar span {
+            padding: 5px ;
+            border: 1px grey solid;
+            border-radius: 5px;
+            /* background-color: grey; */
+        }
+    </style>
+</head>
+<body>
+    <textarea>hellow everyone my name is rohit sahu</textarea>
+    <div class="tool-bar">
+        <span><i class="fa-solid fa-bold"></i></span>
+        <span><i class="fa-solid fa-italic"></i></span>
+        <span><i class="fa-solid fa-underline"></i></span>
+    </div>
+    <script>
+        var textarea = document.querySelector("textarea");
+        textarea.addEventListener("keyup", function(e){
+            if (e.code == "KeyB" && e.ctrlKey == true) {
+                textarea.classList.toggle("bold");
+            }
+            if (e.code == "KeyI" && e.ctrlKey == true) {
+                textarea.classList.toggle("italic");
+            }
+            if (e.code == "KeyU" && e.ctrlKey == true) {
+                textarea.classList.toggle("underline");
+            }
+        });
+    </script>
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Format</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+    }
+
+    textarea {
+      width: 600px;
+      display: block;
+      margin: 30px auto 10px;
+      min-height: 300px;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 6px;
+      border: 1px solid #aaa;
+      outline: none;
+      transition: 0.2s;
+    }
+
+    textarea:focus {
+      border-color: #007bff;
+      box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+    }
+
+    .bold {
+      font-weight: bold;
+    }
+
+    .italic {
+      font-style: italic;
+    }
+
+    .underline {
+      text-decoration: underline;
+    }
+
+    .tool-bar {
+      width: 600px;
+      margin: 20px auto;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .tool-bar span {
+      padding: 8px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      background: white;
+      cursor: pointer;
+      transition: 0.2s;
+      font-size: 1.1rem;
+    }
+
+    .tool-bar span:hover {
+      background: #f0f8ff;
+    }
+
+    .tool-bar span.active {
+      background-color: #007bff;
+      color: white;
+      border-color: #007bff;
+    }
+  </style>
+</head>
+<body>
+  <textarea>hello everyone, my name is Rohit Sahu</textarea>
+
+  <div class="tool-bar">
+    <span id="bold"><i class="fa-solid fa-bold"></i></span>
+    <span id="italic"><i class="fa-solid fa-italic"></i></span>
+    <span id="underline"><i class="fa-solid fa-underline"></i></span>
+  </div>
+
+  <script>
+    var textarea = document.querySelector("textarea");
+    var buttons = document.querySelectorAll(".tool-bar span");
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        var format = btn.id;
+        textarea.classList.toggle(format);
+        btn.classList.toggle("active");
+      });
+    });
+
+    // Keyboard shortcuts
+    textarea.addEventListener("keyup", function (e) {
+      if (e.ctrlKey && e.code === "KeyB") {
+        textarea.classList.toggle("bold");
+        document.getElementById("bold").classList.toggle("active");
+      }
+      if (e.ctrlKey && e.code === "KeyI") {
+        textarea.classList.toggle("italic");
+        document.getElementById("italic").classList.toggle("active");
+      }
+      if (e.ctrlKey && e.code === "KeyU") {
+        textarea.classList.toggle("underline");
+        document.getElementById("underline").classList.toggle("active");
+      }
+    });
+  </script>
+</body>
+</html>

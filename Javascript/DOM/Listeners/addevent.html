@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="inp_box">
+    <h1></h1>
+    
+    <script>
+        var inpBox = document.querySelector("#inp_box");
+        var red = document.querySelector("h1");
+
+        inpBox.addEventListener(
+            "keyup" , 
+            function (e) {
+                // console.log(e.key);
+                if(e.key == "Enter") {
+                    // console.log(inpBox.value);
+                    red.innerText = inpBox.value;
+                    inpBox.value = "";
+                    
+                }
+                
+            }
+        )
+    </script>
+</body>
+</html>

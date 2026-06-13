@@ -1,0 +1,361 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        p {
+            margin: 10px 0;
+        }
+        .container {
+            width: 1000px;
+            margin: 40px auto;
+            /* border: 1px gray solid; */
+            /* padding: 5px; */
+            font-family: Arial;
+        }
+        .row {
+            border: 1px grey solid;
+            padding: 5px;
+            
+        }
+        .title {
+            font-size: 24px ;
+            font-weight: bold;
+             padding: 6px;
+             border-bottom: 2px grey solid;
+        }
+        .content {
+            padding: 6px;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <h1></h1>
+            <div class="title">
+                This is the first title 
+            </div>
+            <div class="content">
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eum facilis ducimus culpa, assumenda fuga labore porro adipisci iusto deleniti laboriosam ea aperiam dolorem quas atque repudiandae eveniet dolor nemo neque!
+
+                </p>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum repellat repudiandae ipsa reiciendis? Eaque, quam sapiente quia, dolore maiores eum molestias dolorem officia veritatis laudantium facilis, velit itaque ducimus consequatur?
+
+                </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem animi commodi a. Asperiores velit, deleniti iure minima molestiae consequuntur incidunt quo nisi! Quis tempore fugiat nihil nesciunt itaque recusandae exercitationem.
+
+                </p>
+            </div>
+        </div>
+        <div class="row">
+            <h1></h1>
+            <div class="title">
+                This is the second title 
+            </div>
+            <div class="content">
+                <p>
+                    Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eum facilis ducimus culpa, assumenda fuga labore porro adipisci iusto deleniti laboriosam ea aperiam dolorem quas atque repudiandae eveniet dolor nemo neque!
+
+                </p>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum repellat repudiandae ipsa reiciendis? Eaque, quam sapiente quia, dolore maiores eum molestias dolorem officia veritatis laudantium facilis, velit itaque ducimus consequatur?
+
+                </p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem animi commodi a. Asperiores velit, deleniti iure minima molestiae consequuntur incidunt quo nisi! Quis tempore fugiat nihil nesciunt itaque recusandae exercitationem.
+
+                </p>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html> -->
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Content Cards</title>
+  <style>
+    /* --- RESET & BASE --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(135deg, #f9fafc, #eef2f7);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    /* --- CARD ROW --- */
+    .row {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      transition: all 0.3s ease;
+      border: 1px solid #e0e0e0;
+    }
+
+    .row:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    /* --- TITLE --- */
+    .title {
+      background: linear-gradient(90deg, #0078ff, #00c6ff);
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: 600;
+      padding: 16px 20px;
+      border-bottom: none;
+      letter-spacing: 0.5px;
+    }
+
+    /* --- CONTENT --- */
+    .content {
+      padding: 20px 24px;
+    }
+
+    .content p {
+      margin-bottom: 14px;
+      font-size: 1rem;
+      color: #555;
+      height: 0;
+      padding: 0;
+      transition: 200ms;
+      overflow: hidden;
+    }
+
+    /* --- NICE DIVIDER --- */
+    .content p:not(:last-child) {
+      border-bottom: 1px solid #f1f1f1;
+      padding-bottom: 12px;
+    }
+
+    /* --- RESPONSIVE --- */
+    @media (max-width: 768px) {
+      .container {
+        width: 90%;
+      }
+      .title {
+        font-size: 1.3rem;
+        padding: 14px 16px;
+        cursor: pointer;
+      }
+      .content {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+      <div class="title">This is the First Title</div>
+      <div class="content">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum facilis ducimus culpa, assumenda fuga labore porro adipisci iusto deleniti laboriosam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum repellat repudiandae ipsa reiciendis? Eaque, quam sapiente quia, dolore maiores eum molestias.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem animi commodi a. Asperiores velit, deleniti iure minima molestiae consequuntur incidunt quo nisi!</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="title">This is the Second Title</div>
+      <div class="content">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum facilis ducimus culpa, assumenda fuga labore porro adipisci iusto deleniti laboriosam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum repellat repudiandae ipsa reiciendis? Eaque, quam sapiente quia, dolore maiores eum molestias.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem animi commodi a. Asperiores velit, deleniti iure minima molestiae consequuntur incidunt quo nisi!</p>
+      </div>
+    </div>
+  </div>
+  <script>
+   var titles = document.querySelectorAll(".title");
+console.log(titles);
+
+for (let title of titles) {
+    title.addEventListener(   // ✅ Correct spelling
+        "click",
+        function () {    // call back function
+            // console.log(title.innerText);
+            // console.log(title.nextElementSibling.scrollHeight);
+            let content = title.nextElementSibling;
+            let height = content.scrollHeight;
+            content.style.height= height + "px";
+            
+        }
+    );
+}
+
+    
+  </script>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Accordion</title>
+  <style>
+    /* --- RESET --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(135deg, #f9fafc, #eef2f7);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    /* --- CARD ROW --- */
+    .row {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      transition: all 0.3s ease;
+      border: 1px solid #e0e0e0;
+    }
+
+    .row:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    /* --- TITLE --- */
+    .title {
+      background: linear-gradient(90deg, #0078ff, #00c6ff);
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: 600;
+      padding: 16px 20px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    /* --- CONTENT --- */
+    .content {
+      padding: 0 24px;
+      height: 0;
+      overflow: hidden;
+      transition: height 0.4s ease;
+    }
+
+    .content p {
+      margin-bottom: 16px;
+      font-size: 1rem;
+      color: #555;
+      line-height: 1.7;
+    }
+
+    .content p:not(:last-child) {
+      border-bottom: 1px solid #f1f1f1;
+      padding-bottom: 12px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        width: 90%;
+      }
+      .title {
+        font-size: 1.3rem;
+        padding: 14px 16px;
+      }
+      .content {
+        padding: 0 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="row">
+      <div class="title">This is the First Title</div>
+      <div class="content">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum facilis ducimus culpa, assumenda fuga labore porro adipisci iusto deleniti laboriosam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum repellat repudiandae ipsa reiciendis? Eaque, quam sapiente quia, dolore maiores eum molestias.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem animi commodi a. Asperiores velit, deleniti iure minima molestiae consequuntur incidunt quo nisi!</p>
+      </div>
+    </div>
+
+    <div class="row">
+      <div class="title">This is the Second Title</div>
+      <div class="content">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum facilis ducimus culpa, assumenda fuga labore porro adipisci iusto deleniti laboriosam.</p>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum repellat repudiandae ipsa reiciendis? Eaque, quam sapiente quia, dolore maiores eum molestias.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem animi commodi a. Asperiores velit, deleniti iure minima molestiae consequuntur incidunt quo nisi!</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const titles = document.querySelectorAll(".title");
+
+    for (let title of titles) {
+      title.addEventListener("click", function () {
+        const content = title.nextElementSibling;
+        const height = content.scrollHeight;
+
+        // Close others (optional accordion behavior)
+        document.querySelectorAll(".content").forEach(c => {
+          if (c !== content) c.style.height = "0px";
+        });
+
+        // Toggle current
+        if (content.style.height && content.style.height !== "0px") {
+          content.style.height = "0px"; // collapse
+        } else {
+          content.style.height = height + "px"; // expand
+        }
+      });
+    }
+  </script>
+</body>
+</html>
+

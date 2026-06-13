@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .container {
+            width: 100%;
+            padding: 5px;
+            display: flex;
+            gap: 5px;
+        }
+        .loader-overlay {
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box {
+            flex-grow: 1;
+        }
+        .box img {
+            width: 100%;
+            height: 100%;
+        }
+        .bar-container {
+            width: 400px;
+            height: 300px;
+            /* border: 1px white solid; */
+            display: flex;
+            gap: 10px;
+            border-bottom: 10px white solid;
+            padding: 0 20px 0 20px;
+        }
+        .bar {
+            background-color: gray;
+            gap: 100%;
+            flex-grow: 1;
+            animation: loader 1s alternate infinite;
+            transform-origin: bottom;
+            transform: scaleY(0);
+            border-radius: 50px 50px 0px 0px ;
+            animation-timing-function: linear;
+        }
+        @keyframes loader {
+            from {
+                transform: scaleY(0)
+            }
+            to {
+                transform: scaleY(1);
+            } 
+        }
+    </style>
+</head>
+<body>
+    <section class="container">
+        <div class="box">
+            <img src="https://picsum.photos/id/237/200/300" alt="">
+        </div>
+        <div class="box">
+            <img src="https://picsum.photos/id/238/200/300" alt="">
+        </div>
+        <div class="box">
+            <img src="https://picsum.photos/id/239/200/300" alt="">
+        </div>
+        <div class="box">
+            <img src="https://picsum.photos/id/240/200/300" alt="">
+        </div>
+        
+    </section>
+    <div class="loader-overlay">
+        <div class="bar-container">
+            <div class="bar" style="background-color: red;"></div>
+            <div class="bar" style="background-color: blue; animation-delay: 0.2s;"></div>
+            <div class="bar" style="background-color: blueviolet; animation-delay: 0.4s"></div>
+            <div class="bar" style="background-color: yellow; animation-delay: 0.6s"></div>
+            <div class="bar" style="background-color: green; animation-delay: 0.8s"></div>
+        </div>
+    </div>
+    
+</body>
+</html>

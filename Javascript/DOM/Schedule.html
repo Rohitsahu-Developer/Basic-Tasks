@@ -1,0 +1,196 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <h1></h1>
+    <script>
+        setTimeout (
+            function(){
+                console.log('Hellow everyone!!');
+                
+            },
+            1000
+        )
+        setInterval(
+            function(){
+                console.log(('Hellow everyone!!'));
+                
+            },
+            1000
+        )
+    </script>
+    
+</body>
+</html> -->
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        h1 {
+            font-size: 50px;
+            font-family: monospace;
+            text-align: center;
+            margin: 50px;
+        }
+    </style>
+</head>
+<body onload="clock()">
+    <h1></h1>
+    <script>
+        var heading = document.querySelector("h1")
+        setInterval (
+            function(){
+                clock();
+
+            },
+            1000
+        )
+        function clock (){
+            var d= new Date ();
+            var phase = "AM"
+            var h = d.getHours();
+            var m = d.getMinutes();
+            var s = d.getSeconds();
+
+            if (h>12){
+                h = h-12;
+                phase="PM"
+            }
+            if (h<10){
+                h="0" + h
+            }
+            if (s<10){
+                s = "0" + s
+            }
+        
+            heading.innerText = `${h}:${m}:${s} ${phase}`;
+        }
+        
+            // // console.clear();
+            // var d = new Date();
+            // heading.innerText= `${d.getHours()}:${d.getMinutes()}:${d.getSeconds()}`;
+            // console.log(d.getHours());
+            // console.log(d.getMinutes());
+            // console.log(d.getSeconds());
+            
+            
+            
+        
+    </script>
+    
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="start ()">Start</button>
+    <button onclick="stop()">Stop</button>
+
+    <script>
+        var xyz; // global scope
+        function start(){
+            xyz=setTimeout(
+                function(){
+                    console.log(("Hii"));
+                    
+                },
+                5000
+            )
+        }
+        function stop(){
+            clearTimeout(xyz);
+        }
+    </script>
+    
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        h1 {
+            text-align: center;
+            font-size: 100px;
+            margin: 50px;
+        }
+        .box {
+            margin: 50px auto;
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <h1>0</h1>
+    <div class="box">
+        <button onclick="start()">Start</button>
+        <button onclick="pause()">Pause</button>
+        <button onclick="stop()">Stop</button>
+    </div>
+    
+    <script>
+        var counter =0;
+        var res = document.querySelector("h1")
+        var intervalHolder ;
+        function start(){
+        intervalHolder= setInterval(
+            function(){
+                counter++;
+                res.innerText= counter;
+            },
+            1000
+        )
+        }
+        // function start(){
+
+        // }
+        function pause(){
+            clearInterval(intervalHolder)
+
+        }
+        function stop(){
+            pause ();
+            counter=0;
+            res.innerText=0;
+
+        }
+    </script>
+    
+</body>
+</html>

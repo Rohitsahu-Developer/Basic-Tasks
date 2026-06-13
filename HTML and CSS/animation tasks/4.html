@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .parent {
+            width: 100%;
+            height: 100%;
+            background-color: black;
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .bar-container {
+            width: 500px;
+            height: 200px;
+            /* border: 1px white solid; */
+            display: flex;
+            /* flex-grow: 1; */
+            gap: 5px;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        .bar {
+            width: 50px;
+            height: 50px;
+            background-color: grey;
+            border-radius: 50px;
+            transform-origin: center;
+            transform: scale(0);
+            animation: bar 1s linear alternate infinite;
+        }
+        @keyframes bar {
+            from{
+                transform: scale(0);
+            }
+            to {
+                transform: scale(1);
+            }
+            
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="bar-container">
+            <div class="bar" style="background-color: red;"></div>
+            <div class="bar" style="background-color: blue; animation-delay: 0.2s;"></div>
+            <div class="bar" style="background-color: blueviolet; animation-delay: 0.4s"></div>
+            <div class="bar" style="background-color: yellow; animation-delay: 0.6s"></div>
+            <div class="bar" style="background-color: yellowgreen; animation-delay: 0.8s"></div>
+        </div>
+    </div>
+    
+</body>
+</html>
