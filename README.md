@@ -3,7 +3,7 @@
 A collection of beginner-friendly web development tasks built using HTML, CSS, and JavaScript to strengthen fundamental programming and frontend development skills.
 
 ## 🚀 Live Demo
-(Add your live website link here)
+https://rohitsahu-developer.github.io/Basic-Tasks/
 
 ---
 
